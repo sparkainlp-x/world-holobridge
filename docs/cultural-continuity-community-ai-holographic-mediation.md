@@ -10,7 +10,7 @@ Status: Conceptual protocol and pre-pilot synthesis. Field pilot not yet deploye
 **Statut / Status:** Protocole conceptuel et synthèse pré-pilote (Dépôt Zenodo / Public-Sector Briefing)
 **Portée / Scope:** Déploiement local de 90 jours (Fredericton / Canada atlantique)
 **Licence / License:** CC-BY-4.0
-**Dépôt Zenodo / Zenodo record:** <!-- DOI to be added on publication -->
+**Dépôt Zenodo / Zenodo record:** DOI 10.5281/zenodo.24784428 — https://zenodo.org/records/24784428 (concept DOI 10.5281/zenodo.24784427)
 
 ---
 
