@@ -1,6 +1,6 @@
 # Evidence register
 
-Every substantive claim in the repository's README and in `docs/heat-resilience-use-case.md`, with an evidence tag and where it is checked. It is a map, not a proof: a tag says how strong the check is, and no tag here means "peer reviewed" or "independently audited". Register last updated for the Unreleased changes on `main` after v0.2.0 (2026-10-27, Toronto time).
+Every substantive claim in the repository's README and in `docs/heat-resilience-use-case.md`, with an evidence tag and where it is checked. It is a map, not a proof: a tag says how strong the check is, and no tag here means "peer reviewed" or "independently audited". Register last updated 2026-12-09 (Toronto time): added the status ladder below and the 2026-12-09 correction-log entry. Previous update for the Unreleased changes on `main` after v0.2.0 (2026-10-27, Toronto time).
 
 ## Tags
 
@@ -11,6 +11,17 @@ Every substantive claim in the repository's README and in `docs/heat-resilience-
 | **vendor claim** | A manufacturer or seller states it. Not independently verified. |
 | **design rationale** | The author's reasoning. Not tested, not measured. |
 | **unverified** | Could not be checked. |
+
+## Status ladder
+
+The tags above say how a claim is checked. The ladder below says how far a technology has gone. Nothing in this repository is independently validated.
+
+| Status | Meaning | Where it shows up here |
+|---|---|---|
+| proposed | An idea or design, written down, not built | Design rationale rows; anything marked [PROPOSED] in the section document |
+| simulated | A design target or a calculation, not a measurement in the world | The [SYNTHETIC] targets in the section document (latency budgets, solar sizing, safety cut-off) |
+| demonstrated | The repository code does what the claim says, on the inputs the tests use | Rows tagged measured by tests |
+| independently validated | Checked by someone outside this project, on real hardware or real data | None. No row in this register carries this status. |
 
 The use-case document has its own tag legend whose "measured" means "the author measured it" (nothing there is). This register uses **measured by tests** only for repository behaviour covered by the test suite.
 

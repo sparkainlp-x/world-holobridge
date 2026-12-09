@@ -18,7 +18,7 @@ Nothing in this section describes an operating mesh. The mesh is proposed. The h
 
 Every meeting on the mesh travels on two streams at once.
 
-Stream α carries spatial and visual presence — the shared holographic figure, the room, the movement. The target codec is VP9/AV1. The target display is a multi-blade persistence-of-vision array running above 120 frames per second. The target latency is below 15 milliseconds. These are design targets, not measured results. [SYNTHETIC]
+Stream α carries spatial and visual presence — the shared holographic figure, the room, the movement. The target codec is VP9/AV1. The target display is a multi-blade persistence-of-vision array running above 120 frames per second. The target latency is below 15 milliseconds for a local link — two hubs in the same room or the same city. That 15 ms figure is a local budget, not a mesh-wide one: light in fibre travels at roughly 200,000 km/s, so propagation alone is about 5 ms each way per 1,000 km, before any processing. Regional and international links get their own budgets, set from the measured link distance and processing time; no international link is promised 15 ms. These are design targets, not measured results. [SYNTHETIC]
 
 Stream β carries Evidence Passports and safety-state exchange — the proof of what was shown, who consented, and whether the room was safe. Every session leaves an append-only record. Every story carries the name of the cultural authority that approved it. Every participant keeps their own data, on their own ground. [PROPOSED]
 
@@ -28,7 +28,7 @@ The two streams are inseparable. Presence without evidence is a show. Evidence w
 
 ## Safety, evidence, and refusal rules
 
-A hub must refuse before it harms. The safety envelope is a microcontroller cut-off that stops the display within 12 milliseconds of an obstruction or an emergency stop. That is a target, not a measured result. [SYNTHETIC]
+A hub must refuse before it harms. The safety envelope is a microcontroller cut-off that stops the display within 12 milliseconds of an obstruction or an emergency stop. That 12 ms is the electrical cut-off target; the time for the spinning blades to actually stop is a separate number, not stated here, and both must be measured before any hub opens. These are targets, not measured results. [SYNTHETIC]
 
 The rules are fail-closed. If consent is unclear, the session does not start. If cultural authority has not approved a story, the story does not play. If the safety state is unknown, the room stays dark. The system refuses rather than guesses. Accessibility is not a mode added later; captions, calm mode, and adaptive controls are part of the room itself. Local data stays local. [PROPOSED]
 
@@ -71,6 +71,8 @@ The mesh grows only when it has earned the right to grow. Three gates, in order.
 A hub is a physical room, and a room needs power. The design uses solar microgrids where possible, so a hub can stand on its own ground.
 
 A Fredericton example is sized at 1.09 kWp of solar with 5.9 kWh of storage. A Marrakech reference is sized for stronger sun and longer days. These are synthetic design examples, not measured installations. They show the shape of a hub that powers itself; they do not claim any hub has been built to this size. [SYNTHETIC]
+
+Sizing basis, Fredericton: PVGIS-ERA5, optimal tilt 43°, about 1,309 kWh/kWp per year; the lowest month (December) averages about 2.43 kWh/kWp per day at 14% system losses (PVGIS 5.3 API, retrieved 24 Oct 2026). The 1.09 kWp figure does not yet state a seasonal margin, storage round-trip losses, or a reliability margin — those will be stated before any build. An external review (Mimir's Well, December 2026) recalculated 1.37 kWp; that figure is recorded here as a proposal under reconciliation, not adopted, until the load assumption behind both numbers is written down. [SYNTHETIC]
 
 *Visual: a diagram of the solar microgrid, labelled synthetic — a design example, not a built installation.*
 
